@@ -1,0 +1,123 @@
+/* CodeCombat đã có sẵn dòng này, ở ngoài phải tự thêm */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(63, 63, 63);
+  margin: 0;
+  padding: 16px;
+}
+
+#content {
+  background-color: white;
+  width: 100%;
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 16px;
+  text-align: center;
+  font-family: sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  border: 1px solid black;
+}
+
+h1 {
+  font-size: 4em;
+  line-height: 1.1;
+  margin: 0.3em 0;
+}
+
+h2 {
+  padding-top: 1em;
+}
+
+.answers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.answer {
+  cursor: pointer;
+  text-align: center;
+  width: 250px;
+  height: 250px;
+  margin: 8px;
+  color: white;
+  background-color: rgb(0, 174, 174);
+  padding: 16px;
+  border: 1px solid black;
+}
+
+.answer img {
+  max-width: 100%;
+  max-height: 150px;
+}
+
+.answerText {
+  font-size: 2em;
+}
+
+.selected {
+  background-color: rgb(100, 146, 255);
+}
+
+.muted {
+  opacity: 0.25;
+}
+
+.result {
+  display: none;
+}
+
+#header {
+  text-align: center;
+  background-color: white;
+}
+
+#footer {
+  text-align: center;
+}
+
+#retryButton {
+  display: none;
+}
+
+/* CodeCombat dùng Bootstrap cho nút; ở ngoài tự tạo kiểu nút */
+.btn {
+  display: block;
+  width: 100%;
+  margin-top: 16px;
+  padding: 14px 20px;
+  font-size: 1.2em;
+  font-weight: bold;
+  color: white;
+  background-color: #0d7dfc;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #085098;
+}
+
+.btn:focus-visible {
+  outline: 3px solid #f07020;
+  outline-offset: 2px;
+}
+
+/* Màn hình nhỏ (điện thoại): mỗi đáp án một hàng */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2.2em;
+  }
+
+  .answer {
+    width: 100%;
+    height: auto;
+    min-height: 120px;
+    margin: 8px 0;
+  }
+}
