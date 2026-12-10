@@ -48,6 +48,9 @@ h2 {
   background-color: rgb(0, 174, 174);
   padding: 16px;
   border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .answer img {
@@ -57,6 +60,7 @@ h2 {
 
 .answerText {
   font-size: 2em;
+  text-align: center;
 }
 
 .selected {
